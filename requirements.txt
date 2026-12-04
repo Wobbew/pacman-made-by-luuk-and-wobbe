@@ -1,0 +1,18 @@
+# --- Linting and type checking (required by the subject) ---
+flake8>=7.0
+mypy>=1.10
+
+# --- Testing (recommended, not graded) ---
+pytest>=8.0
+
+# --- Packaging for Steam / Itch.io (builds a standalone executable) ---
+pyinstaller>=6.0
+
+# --- Graphics library ---
+# Uncomment ONE, depending on what you use:
+pygame>=2.5
+
+# --- Assigned A-Maze-ing package (from another group) ---
+# Install it as-is, without modifying it. Examples:
+# ./path/to/a_maze_ing_package
+# mazegen @ file:./path/to/mazegen-1.0-py3-none-any.whl
